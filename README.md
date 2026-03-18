@@ -1,77 +1,58 @@
 <div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=nasc007&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" align="right" />
+  
+  <div align="left">
+    <h1>👋 Olá, eu sou o Alessandro Nascimento</h1>
+    <p><strong>Desenvolvedor Web Full-Stack | Ex-Técnico de TI (5+ anos)</strong></p>
+    <p>🚀 Transformando problemas em soluções digitais eficientes desde 2019.</p>
+  </div>
 
-<h1>👋 Olá, me chamo Alessandro!</h1>
+  <br>
 
-<h3>✨ Bem-vindo ao meu perfil GitHub</h3>
-
-<p>
-  Técnico de Informática com <strong>5+ anos de experiência</strong> 
-  | Agora Desenvolvedor Web Full-Stack
-</p>
-
-<p><strong>🛠️ Trabalhando com Desenvolvimento Web desde 2019</strong></p>
-
+  <div align="left">
+    <a href="https://www.linkedin.com/in/alessandro-crespi-do-nascimento-a94582b2/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+    <a href="mailto:seu-email@exemplo.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  </div>
 </div>
 
 ---
 
-## 🛠️ **Stack Tecnológica**
+### 💻 Sobre Mim
 
-### **🌐 Front-End**
-<div align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/48px-HTML5_logo_and_wordmark.svg.png" alt="HTML5" width="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/48px-CSS3_logo_and_wordmark.svg.png" alt="CSS3" width="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/48px-Bootstrap_logo.svg.png" alt="Bootstrap" width="40"/>
-  <img src="https://www.botecodigital.dev.br/wp-content/uploads/2021/03/slim.png" alt="Slim Framework" width="80"/>
-  <img src="https://laravel.com/img/logomark.min.svg" alt="Laravel" width="40"/>
-</div>
+Sou um entusiasta de tecnologia que migrou do suporte técnico de infraestrutura para a criação de software. Com mais de 5 anos de bagagem técnica em TI, trago uma visão analítica para o desenvolvimento Web, focando em código limpo e performance.
 
-### **⚙️ Back-End**
-<div align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/48px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" width="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/48px-PHP-logo.svg.png" alt="PHP" width="40"/>
-</div>
+- 🔭 Atualmente trabalhando em projetos Full-Stack com **PHP e Laravel**.
+- 🌱 Aprofundando conhecimentos em **Arquitetura de Sistemas** e **APIs REST**.
+- 💬 Fale comigo sobre: Desenvolvimento Web, Hardware e transição de carreira.
 
 ---
 
-## 📚 **Formação**
-<div align="center">
-  <a href="https://www.udemy.com/course/web-completo/">
-    <img src="https://img.shields.io/badge/Udemy-Desenvolvimento_Web_Completo-blueviolet?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy Curso"/>
-  </a>
-</div>
+### 🛠️ Stack Tecnológica
+
+#### **Linguagens & Frameworks**
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+#### **Ferramentas & DB**
+![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-## 📊 **GitHub Stats**
+### 📊 Estatísticas
 <div align="center">
-
-  ![Alessandro's GitHub Stats](https://github-readme-stats.vercel.app/api?username=nasc007&show_icons=true&theme=radical&hide_border=true)
-
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nasc007&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
----
-
-## 🔗 **Conecte-se Comigo**
-
-<div align="center">
-  <a href="https://github.com/nasc007">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/alessandro-crespi-do-nascimento-a94582b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://twitter.com/alessandronasc0">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
-  </a>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nasc007&layout=compact&theme=radical&hide_border=true" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=nasc007&theme=radical&hide_border=true" />
 </div>
 
 ---
 
 <div align="center">
+  <p><i>"A única maneira de fazer um excelente trabalho é amar o que você faz."</i></p>
   <img src="https://komarev.com/ghpvc/?username=nasc007&style=flat-square&color=blue" alt="Visitors"/>
 </div>
