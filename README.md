@@ -1,9 +1,9 @@
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=nasc007&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" align="right" />
+  <img height="150" src="[https://github-readme-stats.vercel.app/api](https://github-readme-stats-eight-theta.vercel.app/api)?username=nasc007&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" align="right" />
   
   <div align="left">
     <h1>👋 Olá, eu sou o Alessandro Nascimento</h1>
-    <p><strong>Desenvolvedor Web Full-Stack | Ex-Técnico de TI (5+ anos)</strong></p>
+    <p><strong>Full-Stack Developer | PHP & Laravel Enthusiast | Ex-Técnico de TI (5+ anos)</strong></p>
     <p>🚀 Transformando problemas em soluções digitais eficientes desde 2019.</p>
   </div>
 
@@ -38,7 +38,8 @@ Sou um entusiasta de tecnologia que migrou do suporte técnico de infraestrutura
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
 #### **Ferramentas & DB**
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
@@ -46,7 +47,7 @@ Sou um entusiasta de tecnologia que migrou do suporte técnico de infraestrutura
 
 ### 📊 Estatísticas
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nasc007&layout=compact&theme=radical&hide_border=true" />
+  <img width="48%" src="[https://github-readme-stats.vercel.app/api](https://github-readme-stats-eight-theta.vercel.app/api)/top-langs/?username=nasc007&layout=compact&theme=radical&hide_border=true" />
   <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=nasc007&theme=radical&hide_border=true" />
 </div>
 
