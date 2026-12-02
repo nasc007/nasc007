@@ -56,9 +56,6 @@ Atuo na construção de sistemas completos, com foco em código organizado, inte
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nasc007&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nasc007&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=nasc007&theme=radical&hide_border=true" alt="Sequência de contribuições" />
 
 </div>
