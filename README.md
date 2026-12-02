@@ -65,7 +65,7 @@ Atuo na construção de sistemas completos, com foco em código organizado, inte
 Estou aberto a novas oportunidades, networking e projetos desafiadores.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/alessandro-crespi-do-nascimento-a94582b2/)
-- 📧 **Email:** adicione seu endereço aqui
+- 📧 **Email:** nasc007@hotmail.com
 
 <div align="center">
 
